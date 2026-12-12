@@ -1,0 +1,35 @@
+# Backend
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/*.iml
+backend/.idea/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vscode/
+frontend/backend/
+
+# Logs / temp
+*.log
+*.err
+backend-run.*
+frontend-run.*
+_*.png
+_*.pdf
+*.class
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Local env
+.env
+.env.*
+!.env.example
